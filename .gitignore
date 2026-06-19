@@ -17,3 +17,5 @@ out/
 
 # os
 .DS_Store
+/body_full.glb
+/viewer.html
