@@ -3,4 +3,3 @@ scipy
 scikit-image
 trimesh
 pyvista
-fast-simplification

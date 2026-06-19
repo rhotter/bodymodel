@@ -11,11 +11,9 @@ out/
 # vercel
 .vercel/
 
-# large regenerable artifacts (rebuild with scripts/)
+# regenerable artifacts (rebuild with scripts/build_model.py)
 *.npz
 /body.glb
-/body_full.glb
-/viewer.html
 
 # os
 .DS_Store
