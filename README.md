@@ -51,5 +51,3 @@ sinuses, and bowel gas. Surfaces are produced with marching cubes + light Gaussi
 CT and bone/lung labels: TotalSegmentator subject s1397, via PyVista example data. CC BY 4.0.
 Wasserthal et al., *TotalSegmentator: Robust Segmentation of 104 Anatomic Structures in CT Images*,
 Radiology, 2023.
-
-This is a visualization aid, **not a medical device** and not for clinical use.
