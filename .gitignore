@@ -1,0 +1,21 @@
+# python
+.venv/
+__pycache__/
+*.pyc
+
+# node / next
+node_modules/
+.next/
+out/
+
+# vercel
+.vercel/
+
+# large regenerable artifacts (rebuild with scripts/)
+*.npz
+/body.glb
+/body_full.glb
+/viewer.html
+
+# os
+.DS_Store
